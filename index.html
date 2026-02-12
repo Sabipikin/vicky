@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Victoria Ekefre - Technical Support Engineer & Cloud Engineer portfolio. 7+ years IT and Cloud Computing experience.">
+    <meta name="keywords" content="Technical Support, Cloud Engineer, ServiceNow, AWS, Azure">
+    <meta name="author" content="Victoria Ekefre">
+    <title>Victoria Ekefre - Technical Support Engineer & Cloud Engineer</title>
+    <style>
+        * {
+            transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            animation: slideDown 0.6s ease-out;
+        }
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        h1 {
+            margin: 0;
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: 1px;
+        }
+        header h2 {
+            margin: 0.5rem 0 0 0;
+            border: none;
+            padding: 0;
+            color: white;
+            font-size: 1.3rem;
+            font-weight: 300;
+        }
+        h2 {
+            color: #4facfe;
+            border-bottom: 3px solid #00f2fe;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 1.8rem;
+        }
+        .profile {
+            padding: 2rem;
+            background: #f8f9fa;
+            text-align: center;
+        }
+        .profile p {
+            font-size: 1.1rem;
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 1.8;
+            color: #555;
+        }
+        .personal-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+        }
+        .personal-info div {
+            text-align: center;
+        }
+        .personal-info h3 {
+            margin: 0 0 0.5rem 0;
+            color: #4facfe;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .personal-info p {
+            margin: 0;
+        }
+        .personal-info a {
+            color: #4facfe;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+        }
+        .personal-info a:hover {
+            border-bottom: 2px solid #4facfe;
+            color: #00f2fe;
+        }
+        section {
+            padding: 2rem;
+        }
+        .education, .certifications {
+            background: #f0f8ff;
+        }
+        .experience, .skills, .projects {
+            background: #fff8e1;
+        }
+        section:nth-child(odd) {
+            background: #f9f9f9;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        li:before {
+            content: "▶";
+            color: #4facfe;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .skill-category {
+            background: linear-gradient(135deg, #e1f5fe 0%, #b3e5fc 100%);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 5px solid #4facfe;
+            box-shadow: 0 2px 8px rgba(79, 172, 254, 0.1);
+        }
+        .skill-category:hover {
+            box-shadow: 0 4px 16px rgba(79, 172, 254, 0.2);
+            transform: translateY(-3px);
+        }
+        .skill-category h3 {
+            margin-top: 0;
+            color: #4facfe;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 1rem;
+        }
+        .projects li {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #4facfe;
+        }
+        .projects li:hover {
+            box-shadow: 0 5px 20px rgba(79, 172, 254, 0.15);
+            transform: translateX(5px);
+        }
+        .projects a {
+            color: #4facfe;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 0.5rem;
+            border-bottom: 2px solid transparent;
+        }
+        .projects a:hover {
+            border-bottom: 2px solid #4facfe;
+            color: #00f2fe;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #333 0%, #1a1a1a 100%);
+            color: white;
+            font-size: 0.9rem;
+        }
+        strong {
+            color: #2c3e50;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.5rem; }
+            header { padding: 2rem 1rem; }
+            section { padding: 1.5rem; }
+            .personal-info { 
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Victoria Ekefre</h1>
+            <h2 style="border: none; margin: 0.5rem 0 0 0; color: white; padding: 0; text-transform: uppercase; font-size: 1.2rem; letter-spacing: 1px; font-weight: 300;">Technical Support Engineer • Cloud Engineer</h2>
+        </header>
+
+        <section class="profile">
+            <p>Results-driven Technical Support and Cloud Engineer with specialized expertise in enterprise SaaS platforms and frontend technologies. Proven track record resolving 50+ monthly cases while maintaining 95% customer satisfaction. Expert in root cause analysis, performance optimization, and cross-functional collaboration. Passionate about translating complex technical concepts into actionable solutions that drive customer success and product excellence. With 7+ years in IT and Cloud Computing, demonstrated competency in troubleshooting, DevOps technologies, and high customer satisfaction.</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; padding-top: 2rem; border-top: 2px solid #ddd;">
+                <div>
+                    <h3 style="color: #4facfe; margin: 0;">50+</h3>
+                    <p style="margin: 0; color: #666;">Cases Resolved Monthly</p>
+                </div>
+                <div>
+                    <h3 style="color: #4facfe; margin: 0;">95%</h3>
+                    <p style="margin: 0; color: #666;">Customer Satisfaction</p>
+                </div>
+                <div>
+                    <h3 style="color: #4facfe; margin: 0;">7+</h3>
+                    <p style="margin: 0; color: #666;">Years Experience</p>
+                </div>
+                <div>
+                    <h3 style="color: #4facfe; margin: 0;">30%</h3>
+                    <p style="margin: 0; color: #666;">Performance Improvement</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="personal-info">
+            <div>
+                <h3>Location</h3>
+                <p>Dublin, Ireland</p>
+            </div>
+            <div>
+                <h3>Phone</h3>
+                <p>+353 89 958 3439</p>
+            </div>
+            <div>
+                <h3>Email</h3>
+                <p><a href="mailto:vikikef2@gmail.com">vikikef2@gmail.com</a></p>
+            </div>
+            <div>
+                <h3>LinkedIn</h3>
+                <p><a href="https://www.linkedin.com/in/victoria-ekefre" target="_blank">LinkedIn Profile</a></p>
+            </div>
+            <div>
+                <h3>GitHub</h3>
+                <p><a href="https://github.com/vikikefre" target="_blank">GitHub</a></p>
+            </div>
+        </section>
+
+        <section class="education">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Cloud Computing | MSc</strong><br>National College of Ireland, 2022 – 2023<br>Completed relevant coursework in DevSecOps, Cloud Architecture, Cloud Platform Programming, and Cloud Machine Learning.</li>
+                <li><strong>Electrical/Electronic Engineering | B.Eng</strong><br>University of Port Harcourt, 2012 – 2017</li>
+            </ul>
+        </section>
+
+        <section class="experience">
+            <h2>Work Experience</h2>
+            <ul>
+                <li><strong>Technical Support Engineer - Frontend</strong><br>ServiceNow | 2024 – Present<br>Resolved 50+ high-priority technical cases monthly across ServiceNow modules including Project Portfolio Management (PPM), Vulnerability Response, Unified Security Exposure Management (USEM), Strategic Planning Workspace, and Collaborative Work Management (CWM), achieving 95% customer satisfaction rating. Led performance optimization investigations involving Integration Hub actions, database indexing, and UI Builder components, reducing average case resolution time by 30%. Collaborated with Engineering and Product teams to identify and document 15+ critical product defects. Optimized database performance by identifying unindexed lookup fields, improving query response times by 40%.</li>
+                <li><strong>Cloud Support Engineer</strong><br>MainOne Cable Company (Equinix) | 2020 – 2022<br>Managed infrastructure support for 70+ enterprise clients, resolving 150+ monthly tickets with 92% first-contact resolution rate. Enhanced customer infrastructure monitoring using SolarWinds, reducing MTTD by 35% and improving uptime to 99.7%. Configured Commvault backup solutions, ensuring 100% success rate and reducing RTO by 40%. Implemented security policies and configured 30+ VPN tunnels using FortiManager.</li>
+                <li><strong>Tech/Customer Support Specialist</strong><br>Mobil Producing Nigeria Unlimited | 2019 – 2020<br>Provided frontline IT support to 600+ staff, resolving issues with 90% same-day resolution and 4.8/5 satisfaction. Developed Nintex workflow automation for Corrective Action processes, saving $5,000 annually and improving efficiency by 60%. Strengthened network security, reducing incidents by 45%.</li>
+                <li><strong>Network Operations Engineer</strong><br>Centdoor Limited | 2017 – 2018<br>Utilized Wireshark and SolarWinds for network monitoring, resolving 95% anomalies proactively. Managed incidents using BMC Remedy, reducing resolution time by 25%. Implemented TCP/IP and routing protocols (OSPF, BGP), improving performance by 30%.</li>
+            </ul>
+        </section>
+
+        <section class="projects">
+            <h2>Projects</h2>
+            <ul>
+                <li><strong>E-Commerce Web Application</strong><br>Built with Python and Django framework, hosted on AWS Elastic Beanstalk. <a href="https://github.com/vikikefre/ecommerce-app" target="_blank">View on GitHub</a></li>
+                <li><strong>CRUD To-Do List Web Application</strong><br>Developed with JavaScript, using Terraform and Jenkins for IaC and CI/CD, deployed on Elastic Beanstalk. <a href="https://github.com/vikikefre/todo-app" target="_blank">View on GitHub</a></li>
+                <li><strong>Cloud Application with Integrated API Services</strong><br>A scalable cloud app integrating multiple APIs for data processing. <a href="https://github.com/vikikefre/cloud-api-app" target="_blank">View on GitHub</a></li>
+                <li><strong>Dockerized Python Application</strong><br>Accepts Ethereum contract addresses for blockchain interactions, containerized with Docker. <a href="https://github.com/vikikefre/ethereum-docker-app" target="_blank">View on GitHub</a></li>
+            </ul>
+        </section>
+
+        <section class="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend Technologies</h3>
+                    <ul style="padding-left: 0;">
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>UI/UX Design Principles</li>
+                        <li>Browser Developer Tools</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>ServiceNow Platform</h3>
+                    <ul style="padding-left: 0;">
+                        <li>UI Builder & Service Portal</li>
+                        <li>Integration Hub, Flow Designer</li>
+                        <li>Business Rules & Client Scripts</li>
+                        <li>REST/SOAP APIs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Support</h3>
+                    <ul style="padding-left: 0;">
+                        <li>Root Cause Analysis</li>
+                        <li>Performance Optimization</li>
+                        <li>Log Analysis</li>
+                        <li>Incident Management</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Cloud Platforms</h3>
+                    <ul style="padding-left: 0;">
+                        <li>AWS (EC2, S3, RDS, Lambda)</li>
+                        <li>Azure (VMs, Storage, AKS)</li>
+                        <li>Terraform, Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Database & Backend</h3>
+                    <ul style="padding-left: 0;">
+                        <li>SQL (MySQL, PostgreSQL)</li>
+                        <li>NoSQL (MongoDB, Redis)</li>
+                        <li>Query Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Development Tools</h3>
+                    <ul style="padding-left: 0;">
+                        <li>Git & Version Control</li>
+                        <li>JIRA & ServiceNow</li>
+                        <li>Postman, VS Code</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Networking</h3>
+                    <ul style="padding-left: 0;">
+                        <li>TCP/IP, DNS, DHCP</li>
+                        <li>Routing Protocols</li>
+                        <li>VPN Configuration</li>
+                        <li>Network Monitoring</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Methodologies</h3>
+                    <ul style="padding-left: 0;">
+                        <li>Agile/Scrum</li>
+                        <li>ITIL v4 Framework</li>
+                        <li>Customer-Centric Support</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="certifications">
+            <h2>Certifications & Credentials</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #4facfe; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <h4 style="color: #4facfe; margin-top: 0;">ServiceNow Certified System Administrator</h4>
+                    <p style="color: #999; margin: 0.5rem 0 0 0;">Issued May 2025</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #4facfe; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <h4 style="color: #4facfe; margin-top: 0;">AWS Solutions Architect Associate</h4>
+                    <p style="color: #999; margin: 0.5rem 0 0 0;">Issued February 2022</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #4facfe; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <h4 style="color: #4facfe; margin-top: 0;">Azure Administrator Associate</h4>
+                    <p style="color: #999; margin: 0.5rem 0 0 0;">Issued April 2023</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #4facfe; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <h4 style="color: #4facfe; margin-top: 0;">ITIL v4 Foundation</h4>
+                    <p style="color: #999; margin: 0.5rem 0 0 0;">Issued November 2021</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #4facfe; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <h4 style="color: #4facfe; margin-top: 0;">Google IT Support Professional</h4>
+                    <p style="color: #999; margin: 0.5rem 0 0 0;">Issued June 2022</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div style="margin-bottom: 1rem;">
+                <a href="https://www.linkedin.com/in/victoria-ekefre" target="_blank" style="color: white; text-decoration: none; margin: 0 1rem; transition: opacity 0.3s;">LinkedIn</a>
+                <a href="https://github.com/vikikefre" target="_blank" style="color: white; text-decoration: none; margin: 0 1rem; transition: opacity 0.3s;">GitHub</a>
+                <a href="mailto:vikikef2@gmail.com" style="color: white; text-decoration: none; margin: 0 1rem; transition: opacity 0.3s;">Email</a>
+            </div>
+            <p style="margin: 1rem 0 0 0;">&copy; 2026 Victoria Ekefre. All rights reserved.</p>
+        </footer>
+    </div>
+    <script>
+        // Smooth scroll behavior
+        document.documentElement.style.scrollBehavior = 'smooth';
+        
+        // Add fade-in animation to sections on load
+        window.addEventListener('load', () => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach((section, index) => {
+                section.style.animation = `slideDown ${0.6 + index * 0.1}s ease-out`;
+            });
+        });
+
+        // Intersection Observer for lazy animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skill-category, .projects li').forEach(el => {
+            el.style.opacity = '0.7';
+            observer.observe(el);
+        });
+
+        // Smooth link behavior for external links
+        document.querySelectorAll('a[target="_blank"]').forEach(link => {
+            link.addEventListener('mouseenter', function() {
+                this.style.color = '#00f2fe';
+            });
+            link.addEventListener('mouseleave', function() {
+                this.style.color = '#4facfe';
+            });
+        });
+    </script>
+</body>
+</html>
