@@ -1,0 +1,20 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (if applicable)
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
